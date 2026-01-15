@@ -26,6 +26,9 @@ remote/*.txt
 # 但保留 .gitkeep (如果存在) 以便追踪空文件夹
 !remote/.gitkeep
 
+# 忽略 test 目录下的生成文件 (新增)
+test/
+
 # --- 4. 系统垃圾文件 ---
 .DS_Store
 Thumbs.db
