@@ -1,0 +1,8 @@
+# FTP 连接配置模板
+# 使用前请复制为 config/ftp.txt 并填入真实密码
+
+FTP_USER="your_username"
+FTP_PASS="your_password"
+REMOTE_PATH="/path/to/remote"
+FTP_SERVER="10.18.30.191"
+FTP_PORT="21"
